@@ -297,6 +297,8 @@ Adote o padrão editorial do material. Em títulos comuns em português, maiúsc
 
 Siga a convenção editorial do material. Preserve a grafia e a pontuação que façam parte de uma citação literal.
 
+No exemplo abaixo, o restante do material usa aspas retas. Se o material usar aspas curvas de forma consistente, mantenha-as.
+
 **Antes**
 
 > No relatório, a seção aparece como “Cronograma”.
